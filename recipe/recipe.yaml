@@ -13,7 +13,7 @@ source:
     - 0001-Fix-build-with-Qt-6.10.patch
 
 build:
-  number: 0
+  number: 1
   skip: not linux
   script: build.sh
 
