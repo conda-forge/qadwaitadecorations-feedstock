@@ -24,6 +24,10 @@ requirements:
     - ${{ stdlib('c') }}
     - cmake
     - ninja
+    - if: build_platform != target_platform
+      then:
+        # moc, qtwaylandscanner, ... must run on the build machine
+        - qt6-main
   host:
     - qt6-main
     - libgl-devel
